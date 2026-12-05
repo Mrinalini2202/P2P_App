@@ -14,7 +14,6 @@ Unlike traditional file-sharing platforms that upload files to cloud storage, Dr
 |---|---|
 | Developer | Mrinalini Sharma |
 | SAP ID | 590023457 |
-| Role | Sole Developer |
 | Project Name | DropZone – Direct File Sharing |
 
 ## 3. Technologies Used
